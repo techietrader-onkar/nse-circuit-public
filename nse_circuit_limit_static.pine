@@ -4,7 +4,7 @@ indicator("NSE Circuit Limit - Static", shorttitle="NSE Circuit", overlay=true)
 // AUTO-GENERATED FILE.
 // Source: NSE sec_list.csv.
 // Regenerate this file instead of manually editing symbol groups.
-// Generated: 2026-12-01 12:36:59
+// Generated: 2026-12-02 12:28:53
 // Unique symbols: 3622
 
 // Table settings
